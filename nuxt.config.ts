@@ -91,6 +91,8 @@ export default defineNuxtConfig({
     detectBrowserLanguage: {
       useCookie: true,
       cookieKey: 'i18n_redirected',
+      cookieSecure: process.env.NODE_ENV === 'production',
+      cookieCrossOrigin: false,
       redirectOn: 'root',
       alwaysRedirect: false
     }
